@@ -35,6 +35,21 @@ I am particularly interested in solving complex problems at the intersection of 
 
 The source code is private. [See Shova](https://ei8n40consults.com/businesshub/) or [try it](https://app.ei8n40consults.com).
 
+## Published articles
+
+I write about managing API products, drawing on my work in payments.
+
+| Article | What it covers |
+| --- | --- |
+| [API Product Strategy](https://github.com/dhejidavids/api-product-management/blob/main/docs/api-product-strategy.md) | Building for adoption, reliability and commercial growth. |
+| [API Product Discovery](https://github.com/dhejidavids/api-product-management/blob/main/docs/api-product-discovery.md) | From customer problems to validated product opportunities. |
+| [API Lifecycle Management](https://github.com/dhejidavids/api-product-management/blob/main/docs/api-lifecycle-management.md) | A product management framework for payment APIs, from discovery to retirement. |
+| [API Monetisation](https://github.com/dhejidavids/api-product-management/blob/main/docs/api-monetisation.md) | Commercial strategy and unit economics for API products. |
+| [Developer Experience](https://github.com/dhejidavids/api-product-management/blob/main/docs/developer-experience.md) | Designing API products developers can integrate, trust and scale. |
+| [API Reliability and Metrics](https://github.com/dhejidavids/api-product-management/blob/main/docs/api-reliability-and-metrics.md) | Managing payment platform reliability as a product. |
+
+[See the full API Product Management library](https://github.com/dhejidavids/api-product-management).
+
 ## Areas of expertise
 
 **Product leadership:** Product Strategy, Product Discovery, Roadmap Prioritisation, Commercialisation, Product Lifecycle Management, OKRs.
@@ -45,13 +60,12 @@ The source code is private. [See Shova](https://ei8n40consults.com/businesshub/)
 
 **Engineering collaboration:** Agile Delivery, Technical Documentation, User Acceptance Testing, Incident Management, Data Analytics, Distributed Teams.
 
-## Professional portfolio
+## Coming next
 
-The following repositories are planned:
+I plan to add these repositories:
 
 | Repository | Focus |
 | --- | --- |
-| `api-product-management` | API strategy, integration patterns, developer experience and lifecycle management. |
 | `payment-systems-architecture` | Conceptual payment architecture, transaction flows, settlement and reconciliation. |
 | `technical-product-case-studies` | Practical lessons from solving complex technical and commercial challenges. |
 | `platform-reliability-playbook` | Reliability, observability, incident management and operational resilience. |
