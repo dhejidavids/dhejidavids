@@ -19,11 +19,21 @@ I am particularly interested in solving complex problems at the intersection of 
 | Metric | Impact |
 | --- | --- |
 | $59M | Monthly transaction value |
-| $3.7M | Annual portfolio revenue accountability |
+| Up to $3.7M | Annual portfolio revenue accountability |
 | 99.6% | Transaction success rate achieved |
 | 30% | Revenue growth within six months |
-| 90% | Reduction in processing failures |
+| About 87% | Reduction in failed transactions (success rate up from 97% to 99.6%) |
 | 80% | Reduction in customer support tickets |
+
+## Featured project: Shova
+
+**[Shova](https://ei8n40consults.com/businesshub/)** (originally BusinessHub), by Ei8n40 Consults, helps small businesses in Nigeria run their business from one place.
+
+- **What it does:** quotes, invoices and receipts, customer and product records, costing and profit reports, and an online shop that takes orders through WhatsApp.
+- **My role:** I made the product decisions end to end.
+- **Status:** live and open for sign-up, with a free 7-day trial.
+
+The source code is private. [See Shova](https://ei8n40consults.com/businesshub/) or [try it](https://app.ei8n40consults.com).
 
 ## Areas of expertise
 
